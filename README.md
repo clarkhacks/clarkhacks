@@ -19,11 +19,11 @@
 
 ### Blogs posts
 <!-- DEVDOJO:START -->
+- [Rebuilding SayHi.biz on Cloudflare Workers: D1, R2, Paddle and a Mobile App](https://www.clark.today/blog/sayhi-rebuild/)
 - [Building Mozart&#39;s Glass House | Devlog #1](https://www.clark.today/blog/mozarts-glass-house-devlog-1/)
 - [Building a Digital Shop with Square SDK and Astro](https://www.clark.today/blog/building-digital-shop-square-sdk/)
 - [Ditching Microsoft Business For Purelymail](https://www.clark.today/blog/ditching-microsoft-for-purelymail/)
 - [Adding TOTP-Based 2FA to SayHi.biz](https://www.clark.today/blog/totp/)
-- [Building SayHi.biz: A Smart Review Management Platform](https://www.clark.today/blog/sayhi-biz/)
 <!-- DEVDOJO:END -->
 
 <h3 align="left">Connect with me:</h3>
