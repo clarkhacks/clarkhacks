@@ -19,11 +19,11 @@
 
 ### Blogs posts
 <!-- DEVDOJO:START -->
+- [Building Midnight Trawl | Devlog #1](https://www.clark.today/blog/building-midnight-trawl-devlog-1/)
 - [Building Toll Span | Devlog #3](https://www.clark.today/blog/building-toll-span-devlog-3/)
 - [Building Toll Span | Devlog #2](https://www.clark.today/blog/building-toll-span-devlog-2/)
 - [Building Toll Span | Devlog #1](https://www.clark.today/blog/building-toll-span-devlog-1/)
 - [Building RepoPrune with SwiftUI, the GitHub API, and Cloudflare Workers](https://www.clark.today/blog/building-repoprune/)
-- [Rebuilding SayHi.biz on Cloudflare Workers: D1, R2, Paddle and a Mobile App](https://www.clark.today/blog/sayhi-rebuild/)
 <!-- DEVDOJO:END -->
 
 <h3 align="left">Connect with me:</h3>
